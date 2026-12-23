@@ -1,0 +1,4 @@
+@echo off
+cd /d "%~dp0"
+set F=%WINDIR%\Microsoft.NET\Framework64\v4.0.30319
+"%F%\csc.exe" /nologo /target:winexe /optimize+ /win32icon:santa.ico /nowarn:618 /out:SantaOverlay.exe /lib:"%F%\WPF" /r:PresentationFramework.dll,PresentationCore.dll,WindowsBase.dll,System.Xaml.dll,System.Windows.Forms.dll,System.Drawing.dll /resource:sprites\sprites.txt,sprites.txt /resource:sprites\shovel.png,shovel.png /resource:sprites\deer.png,deer.png /resource:sprites\deerfar.png,deerfar.png /resource:sprites\rudolph.png,rudolph.png /resource:sprites\sleigh.png,sleigh.png /resource:sprites\scaffold.png,scaffold.png /resource:sprites\truck.png,truck.png /resource:sprites\cheer.png,cheer.png /resource:sprites\fail.png,fail.png /resource:sprites\nap.png,nap.png /resource:sprites\cocoa.png,cocoa.png /resource:sprites\hit.png,hit.png /resource:sprites\gift.png,gift.png SantaOverlay.cs
